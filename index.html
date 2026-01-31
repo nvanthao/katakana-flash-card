@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0e27">
+    <meta name="description" content="Learn Katakana characters with cyberpunk-inspired flash cards">
+    <title>カタカナ Flash Cards</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Noto+Sans+JP:wght@400;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scan-lines"></div>
+    <div class="grid-overlay"></div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="title-en">KATAKANA</span>
+                <span class="title-jp">カタカナ</span>
+            </h1>
+            <div class="subtitle">フラッシュカード</div>
+        </header>
+
+        <div class="card-container">
+            <div class="card-glow"></div>
+            <div class="flash-card" id="flashCard">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-corner tl"></div>
+                        <div class="card-corner tr"></div>
+                        <div class="card-corner bl"></div>
+                        <div class="card-corner br"></div>
+                        <div class="katakana" id="katakana"></div>
+                        <div class="tap-hint">TAP TO REVEAL</div>
+                    </div>
+                    <div class="card-back">
+                        <div class="card-corner tl"></div>
+                        <div class="card-corner tr"></div>
+                        <div class="card-corner bl"></div>
+                        <div class="card-corner br"></div>
+                        <div class="meaning" id="meaning"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prevBtn" class="btn btn-nav">
+                <span class="btn-icon">◀</span>
+                <span class="btn-text">PREV</span>
+            </button>
+
+            <div class="progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text">
+                    <span id="currentIndex">1</span> / <span id="totalCards">0</span>
+                </div>
+            </div>
+
+            <button id="nextBtn" class="btn btn-nav">
+                <span class="btn-text">NEXT</span>
+                <span class="btn-icon">▶</span>
+            </button>
+        </div>
+
+        <div class="character-nav">
+            <div class="nav-header">CHARACTER SELECT</div>
+            <div id="characterButtons"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Register service worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then((registration) => {
+                        console.log('Service Worker registered:', registration);
+                    })
+                    .catch((error) => {
+                        console.log('Service Worker registration failed:', error);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>

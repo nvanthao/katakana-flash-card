@@ -1,0 +1,229 @@
+{
+  "ア": [
+    "アニメ (anime) - animation",
+    "アメリカ (amerika) - America",
+    "アマゾン (amazon) - Amazon"
+  ],
+  "イ": [
+    "イケア (ikea) - IKEA",
+    "インスタ (insuta) - Instagram",
+    "イタリア (itaria) - Italy"
+  ],
+  "ウ": [
+    "ウーバー (ūbā) - Uber",
+    "ウイスキー (uisukī) - whiskey",
+    "ウクライナ (ukuraina) - Ukraine"
+  ],
+  "エ": [
+    "エアコン (eakon) - air conditioner",
+    "エネルギー (enerugī) - energy",
+    "エジプト (ejiputo) - Egypt"
+  ],
+  "オ": [
+    "オレンジ (orenji) - orange",
+    "オーストラリア (ōsutoraria) - Australia",
+    "オリンピック (orinpikku) - Olympics"
+  ],
+  "カ": [
+    "カメラ (kamera) - camera",
+    "カナダ (kanada) - Canada",
+    "カフェ (kafe) - café"
+  ],
+  "キ": [
+    "キャノン (kyanon) - Canon",
+    "キッチン (kitchin) - kitchen",
+    "キャンプ (kyanpu) - camp"
+  ],
+  "ク": [
+    "クリスマス (kurisumasu) - Christmas",
+    "クッキー (kukkī) - cookie",
+    "クレジット (kurejitto) - credit"
+  ],
+  "ケ": [
+    "ケーキ (kēki) - cake",
+    "ケンタッキー (kentakkī) - Kentucky (KFC)",
+    "ケニア (kenia) - Kenya"
+  ],
+  "コ": [
+    "コーヒー (kōhī) - coffee",
+    "コカコーラ (kokakōra) - Coca-Cola",
+    "コンピューター (konpyūtā) - computer"
+  ],
+  "サ": [
+    "サッカー (sakkā) - soccer",
+    "サムスン (samusun) - Samsung",
+    "サンドイッチ (sandoitchi) - sandwich"
+  ],
+  "シ": [
+    "シャワー (shawā) - shower",
+    "シャネル (shaneru) - Chanel",
+    "システム (shisutemu) - system"
+  ],
+  "ス": [
+    "スターバックス (sutābakkusu) - Starbucks",
+    "スポーツ (supōtsu) - sports",
+    "スマホ (sumaho) - smartphone"
+  ],
+  "セ": [
+    "セブンイレブン (sebun-irebun) - 7-Eleven",
+    "セーター (sētā) - sweater",
+    "セキュリティ (sekyuriti) - security"
+  ],
+  "ソ": [
+    "ソニー (sonī) - Sony",
+    "ソファー (sofā) - sofa",
+    "ソフト (sofuto) - soft/software"
+  ],
+  "タ": [
+    "タクシー (takushī) - taxi",
+    "タイ (tai) - Thailand",
+    "タワー (tawā) - tower"
+  ],
+  "チ": [
+    "チーズ (chīzu) - cheese",
+    "チケット (chiketto) - ticket",
+    "チョコレート (chokorēto) - chocolate"
+  ],
+  "ツ": [
+    "ツアー (tsuā) - tour",
+    "ツイッター (tsuittā) - Twitter",
+    "ツナ (tsuna) - tuna"
+  ],
+  "テ": [
+    "テレビ (terebi) - television",
+    "テスラ (tesura) - Tesla",
+    "テニス (tenisu) - tennis"
+  ],
+  "ト": [
+    "トヨタ (toyota) - Toyota",
+    "トイレ (toire) - toilet",
+    "トマト (tomato) - tomato"
+  ],
+  "ナ": [
+    "ナイキ (naiki) - Nike",
+    "ナイフ (naifu) - knife",
+    "ナビ (nabi) - navigation"
+  ],
+  "ニ": [
+    "ニュース (nyūsu) - news",
+    "ニューヨーク (nyūyōku) - New York",
+    "ニコン (nikon) - Nikon"
+  ],
+  "ヌ": [
+    "ヌードル (nūdoru) - noodle",
+    "ヌーベル (nūberu) - nouvelle",
+    "ヌガー (nugā) - nougat"
+  ],
+  "ネ": [
+    "ネット (netto) - internet/net",
+    "ネットフリックス (nettoforikkusu) - Netflix",
+    "ネクタイ (nekutai) - necktie"
+  ],
+  "ノ": [
+    "ノート (nōto) - notebook",
+    "ノキア (nokia) - Nokia",
+    "ノルウェー (noruwē) - Norway"
+  ],
+  "ハ": [
+    "ハンバーガー (hanbāgā) - hamburger",
+    "ハワイ (hawai) - Hawaii",
+    "ハリウッド (hariuddo) - Hollywood"
+  ],
+  "ヒ": [
+    "ヒーター (hītā) - heater",
+    "ピザ (piza) - pizza",
+    "ビール (bīru) - beer"
+  ],
+  "フ": [
+    "フェイスブック (feisubukku) - Facebook",
+    "フランス (furansu) - France",
+    "ファイル (fairu) - file"
+  ],
+  "ヘ": [
+    "ヘリコプター (herikoputā) - helicopter",
+    "ヘッドホン (heddohon) - headphones",
+    "ページ (pēji) - page"
+  ],
+  "ホ": [
+    "ホテル (hoteru) - hotel",
+    "ホンダ (honda) - Honda",
+    "ポスト (posuto) - post"
+  ],
+  "マ": [
+    "マクドナルド (makudonarudo) - McDonald's",
+    "マイク (maiku) - microphone",
+    "マウス (mausu) - mouse"
+  ],
+  "ミ": [
+    "ミルク (miruku) - milk",
+    "ミニ (mini) - mini",
+    "ミュージック (myūjikku) - music"
+  ],
+  "ム": [
+    "ムービー (mūbī) - movie",
+    "ムード (mūdo) - mood",
+    "ムーン (mūn) - moon"
+  ],
+  "メ": [
+    "メール (mēru) - email",
+    "メニュー (menyū) - menu",
+    "メルセデス (merusedesu) - Mercedes"
+  ],
+  "モ": [
+    "モニター (monitā) - monitor",
+    "モデル (moderu) - model",
+    "モバイル (mobairu) - mobile"
+  ],
+  "ヤ": [
+    "ヤフー (yafū) - Yahoo",
+    "ヤマハ (yamaha) - Yamaha",
+    "ヤード (yādo) - yard"
+  ],
+  "ユ": [
+    "ユーチューブ (yūchūbu) - YouTube",
+    "ユーザー (yūzā) - user",
+    "ユニクロ (yunikuro) - Uniqlo"
+  ],
+  "ヨ": [
+    "ヨーロッパ (yōroppa) - Europe",
+    "ヨーグルト (yōguruto) - yogurt",
+    "ヨガ (yoga) - yoga"
+  ],
+  "ラ": [
+    "ラーメン (rāmen) - ramen",
+    "ライオン (raion) - lion",
+    "ラジオ (rajio) - radio"
+  ],
+  "リ": [
+    "リモート (rimōto) - remote",
+    "リンク (rinku) - link",
+    "リサイクル (risaikuru) - recycle"
+  ],
+  "ル": [
+    "ルール (rūru) - rule",
+    "ルーム (rūmu) - room",
+    "ルート (rūto) - route"
+  ],
+  "レ": [
+    "レストラン (resutoran) - restaurant",
+    "レモン (remon) - lemon",
+    "レベル (reberu) - level"
+  ],
+  "ロ": [
+    "ロボット (robotto) - robot",
+    "ロンドン (rondon) - London",
+    "ロビー (robī) - lobby"
+  ],
+  "ワ": [
+    "ワイン (wain) - wine",
+    "ワシントン (washinton) - Washington",
+    "ワード (wādo) - word"
+  ],
+  "ヲ": [
+    "ヲタク (wotaku) - otaku"
+  ],
+  "ン": [
+    "サンフランシスコ (sanfuranshisuko) - San Francisco",
+    "レストラン (resutoran) - restaurant"
+  ]
+}
